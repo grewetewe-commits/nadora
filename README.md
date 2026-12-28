@@ -16,6 +16,7 @@ Nadora mencatat lagu dari video yang kamu Like atau Repost di TikTok dan Instagr
 - Mendengarkan cuplikan 30 detik
 - Mencari catatan lama berdasarkan tanggal, bulan, penyanyi, atau jenis
 - Mengirim lagu ke playlist Spotify, YouTube Music, Apple Music, atau Deezer
+- Menampilkan lagu yang sedang tren di TikTok, Indonesia, dan dunia, diperbarui setiap hari
 - Memberi saran lagu baru setiap hari
 - Menyimpan dan memulihkan cadangan
 
