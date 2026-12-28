@@ -8,9 +8,11 @@ Berlaku sejak 28 Desember 2026.
 
 **Yang dikirim lewat internet.**
 
-- Judul, nama penyanyi, dan kata yang kamu cari dikirim ke katalog Deezer dan Apple (iTunes) untuk mengambil sampul dan cuplikan. Ini bisa dimatikan di Pengaturan, "Cek judul online".
+- Judul, nama penyanyi, dan kata yang kamu cari dikirim ke katalog Deezer dan Apple (iTunes) untuk mengambil sampul dan cuplikan. Kalau lagu di video tidak terbaca, beberapa kata dari keterangan videonya ikut dicari di sana untuk menebak judulnya. Ini bisa dimatikan di Pengaturan, "Cek judul online".
 - Nadora mengambil daftar video krewell dari YouTube, serta info versi dan aturan baca terbaru dari GitHub. Catatanmu tidak ikut dikirim.
 - Seperti situs lain, layanan di atas bisa melihat alamat IP kamu.
+
+**Belajar dari Like.** Nadora mengingat hashtag mana yang sering memakai lagu apa. Ingatan ini hanya ada di HP kamu.
 
 **Kirim ke playlist.** Kalau kamu memilih fitur ini, daftar lagunya disalin dan situs TuneMyMusic dibuka. Login dilakukan di halaman layanan musikmu. Nadora tidak menerima kata sandimu.
 

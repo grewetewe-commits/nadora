@@ -11,6 +11,8 @@ Nadora mencatat lagu dari video yang kamu Like atau Repost di TikTok dan Instagr
 ## Yang bisa dilakukan
 
 - Mencatat judul lagu, penyanyi, dan pembuat videonya saat kamu menekan Like atau Repost
+- Menebak lagu dari keterangan video kalau suaranya tercatat sebagai "suara asli", lalu menanyakannya ke kamu
+- Mencari lagu lewat judul, penyanyi, potongan lirik, atau nama trennya
 - Mendengarkan cuplikan 30 detik
 - Mencari catatan lama berdasarkan tanggal, bulan, penyanyi, atau jenis
 - Mengirim lagu ke playlist Spotify, YouTube Music, Apple Music, atau Deezer
@@ -19,9 +21,18 @@ Nadora mencatat lagu dari video yang kamu Like atau Repost di TikTok dan Instagr
 
 ## Cara memasang
 
-1. Unduh file `Nadora-(versi).apk`, lalu buka. Android akan meminta izin memasang aplikasi dari browser.
-2. Buka Nadora dan ikuti petunjuknya sampai layanan "Nadora" aktif di Aksesibilitas.
-3. Kalau muncul tulisan "Setelan terbatas", buka info aplikasi Nadora, ketuk titik tiga di pojok kanan atas, pilih "Izinkan setelan terbatas", lalu ulangi langkah 2.
+**1. Unduh dan pasang.** Buka file `Nadora-(versi).apk`. Kalau Android bertanya, izinkan browser memasang aplikasi.
+
+**2. Coba nyalakan.** Buka Nadora, tekan **Setuju dan nyalakan**, lalu nyalakan Nadora di halaman Aksesibilitas. Kalau langsung menyala, selesai.
+
+**3. Kalau muncul "Aplikasi tidak diberi akses" atau "Setelan terbatas":**
+
+1. Tutup pesannya.
+2. Buka Setelan > Aplikasi > Nadora.
+3. Ketuk titik tiga di kanan atas, pilih **Izinkan setelan terbatas**.
+4. Kembali ke Aksesibilitas dan nyalakan Nadora.
+
+Pesan itu muncul di Android 13 ke atas untuk aplikasi dari luar Play Store yang butuh izin ini, dan cukup dilewati sekali. Nadora juga menampilkan langkah-langkahnya di layar.
 
 Untuk update, tekan **Update** di tab Profil, lalu pasang file yang terunduh. Aplikasi lama tidak perlu dihapus dan catatanmu tetap ada.
 
@@ -39,7 +50,7 @@ Penjelasan lengkap tentang data ada di [PRIVASI.md](PRIVASI.md).
 
 ## Yang perlu diketahui
 
-- Video dengan "suara asli" tidak punya judul lagu, jadi masuk ke bagian yang perlu dicek.
+- Video dengan "suara asli" tidak punya judul lagu. Nadora mencoba menebaknya, dan tebakannya bisa salah, jadi dengarkan dulu sebelum disimpan.
 - Tidak semua Reels menampilkan nama lagu di layar. Yang tidak tampil tidak bisa dibaca.
 - TikTok dan Instagram sebaiknya memakai bahasa Indonesia atau Inggris.
 - Kalau TikTok atau Instagram mengubah tampilannya, sebagian lagu bisa tidak terbaca sampai Nadora diperbarui.
@@ -47,6 +58,8 @@ Penjelasan lengkap tentang data ada di [PRIVASI.md](PRIVASI.md).
 - Unduh hanya dari halaman ini. Kode SHA-256 tiap file ada di catatan rilisnya.
 
 Nadora tidak terhubung dengan TikTok, Instagram, Spotify, atau layanan lain yang disebut di sini.
+
+Tahu nama tren yang beda dari judul lagunya? Kirim lewat Issues, nanti ditambahkan ke [julukan.txt](julukan.txt).
 
 ## Kontak dan dukungan
 
