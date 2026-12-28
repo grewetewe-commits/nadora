@@ -1,10 +1,10 @@
 # Privasi Nadora
 
-Berlaku sejak 28 Desember 2026.
+Berlaku sejak 29 Desember 2026.
 
-**Yang disimpan.** Judul lagu, penyanyi, nama pembuat video, keterangan video, link video yang kamu bagikan ke Nadora, dan waktunya. Semuanya disimpan di HP kamu. Nadora tidak punya server, akun, iklan pihak lain, atau pelacak.
+**Yang disimpan.** Judul lagu, penyanyi, nama pembuat video, keterangan video, link video yang kamu bagikan ke Nadora, waktunya, dan riwayat 80 Like terakhir beserta hasilnya. Semuanya disimpan di HP kamu. Nadora tidak punya server, akun, iklan pihak lain, atau pelacak.
 
-**Yang dibaca.** Saat kamu menekan Like, Repost, atau Bagikan di TikTok dan Instagram, Nadora membaca nama lagu, nama pembuat, dan keterangan video yang sedang tampil. Aplikasi lain tidak dibaca.
+**Yang dibaca.** Saat kamu menekan Like, Repost, atau Bagikan di TikTok dan Instagram, Nadora membaca nama lagu, nama pembuat, dan keterangan video yang sedang tampil. Untuk Like lewat ketuk dua kali di Instagram, Nadora mengenali tanda hati yang muncul di layar. Aplikasi lain tidak dibaca.
 
 **Yang dikirim lewat internet.**
 

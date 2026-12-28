@@ -18,6 +18,7 @@ Nadora mencatat lagu dari video yang kamu Like atau Repost di TikTok dan Instagr
 - Mengirim lagu ke playlist Spotify, YouTube Music, Apple Music, atau Deezer
 - Menampilkan lagu yang sedang tren di TikTok, Indonesia, dan dunia, diperbarui setiap hari
 - Memberi saran lagu baru setiap hari
+- Menampilkan riwayat 80 Like terakhir dan hasilnya, supaya kelihatan kalau ada yang tidak masuk
 - Menyimpan dan memulihkan cadangan
 
 ## Cara memasang
@@ -41,7 +42,7 @@ Untuk update, tekan **Update** di tab Profil, lalu pasang file yang terunduh. Ap
 
 TikTok dan Instagram tidak menyediakan cara lain untuk mengetahui lagu di video yang kamu Like. Dengan izin ini, Nadora membaca nama lagu, nama pembuat, dan keterangan video yang sedang tampil.
 
-- Hanya bekerja di TikTok dan Instagram, dan hanya saat kamu menekan Like, Repost, atau Bagikan
+- Hanya bekerja di TikTok dan Instagram, dan hanya membaca video yang kamu Like (lewat tombol atau ketuk dua kali), Repost, atau bagikan
 - Tidak mengetuk, mengetik, atau mengubah apa pun
 - Tidak membaca pesan atau kata sandi
 
