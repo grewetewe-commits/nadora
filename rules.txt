@@ -1,0 +1,7 @@
+# Aturan tambahan Nadora. Dibaca aplikasi paling sering sekali sehari.
+# Pakai kalau TikTok atau Instagram mengganti label setelah update. Satu baris satu aturan: kunci=nilai
+# song=      awalan label lagu di TikTok, misalnya Contains:
+# disc=      awalan label piringan TikTok, misalnya Sound:
+# like=  unlike=  repost=  share=     awalan label tombol
+# ig_info=  ig_caption=  ig_creator=  ig_like=     ID tampilan Instagram
+# tt_creator=  tt_caption=     ID tampilan TikTok
