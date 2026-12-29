@@ -16,7 +16,13 @@ Berlaku sejak 29 Desember 2026.
 
 **Kirim ke playlist.** Kalau kamu memilih fitur ini, daftar lagunya disalin dan situs TuneMyMusic dibuka. Login dilakukan di halaman layanan musikmu. Nadora tidak menerima kata sandimu.
 
-**Cadangan.** Kalau cadangan Google di HP kamu aktif, Android ikut mencadangkan catatan Nadora ke akun Google milikmu.
+**Update.** Kalau kamu menekan Update, Nadora mengunduh versi barunya dari GitHub, mencocokkan kode SHA-256 dan kuncinya, lalu menyerahkannya ke Android untuk dipasang setelah kamu setuju. Izin memasang aplikasi tidak dipakai untuk hal lain.
+
+**Foto profil.** Foto yang kamu pilih disalin kecil ke Nadora di HP kamu dan tidak dikirim ke mana pun.
+
+**Laporan masalah.** Kalau Nadora berhenti mendadak, kode masalahnya disimpan di HP. Isinya hanya terkirim kalau kamu sendiri yang membagikannya.
+
+**Cadangan.** Nadora menyimpan salinan catatan di HP, dipakai kalau file utamanya rusak. Kalau cadangan Google di HP kamu aktif, Android ikut mencadangkan catatan Nadora ke akun Google milikmu.
 
 **Menghapus data.** Hapus catatan satu per satu di aplikasi, atau copot Nadora untuk menghapus semuanya dari HP. Kalau cadangan Google aktif, salinannya bisa tetap ada di akun Google kamu.
 
