@@ -37,7 +37,7 @@ Nadora mencatat lagu dari video yang kamu Like atau Repost di TikTok dan Instagr
 
 Pesan itu muncul di Android 13 ke atas untuk aplikasi dari luar Play Store yang butuh izin ini, dan cukup dilewati sekali. Nadora juga menampilkan langkah-langkahnya di layar.
 
-Untuk update, tekan **Update** di tab Profil. Nadora mengunduh, memeriksa, dan memasang versi barunya, lalu menghapus file unduhannya. Pertama kali, Android minta izin "Izinkan dari sumber ini". Aplikasi lama tidak perlu dihapus dan catatanmu tetap ada.
+Untuk update, tekan **Update** di tab Profil, lalu ketuk filenya di folder Download. Setelah terpasang, Nadora menghapus file itu sendiri. Aplikasi lama tidak perlu dihapus dan catatanmu tetap ada.
 
 ## Kenapa butuh izin Aksesibilitas
 
@@ -47,7 +47,7 @@ TikTok dan Instagram tidak menyediakan cara lain untuk mengetahui lagu di video 
 - Tidak mengetuk, mengetik, atau mengubah apa pun
 - Tidak membaca pesan atau kata sandi
 
-Izin lainnya: internet untuk mencari sampul dan cuplikan lagu, memasang aplikasi hanya untuk versi baru Nadora sendiri, notifikasi untuk ringkasan, dan mulai otomatis untuk memeriksa pencatatan setelah HP dinyalakan ulang.
+Izin lainnya: internet untuk mencari sampul dan cuplikan lagu, notifikasi untuk ringkasan, dan mulai otomatis untuk memeriksa pencatatan setelah HP dinyalakan ulang.
 
 Penjelasan lengkap tentang data ada di [PRIVASI.md](PRIVASI.md).
 

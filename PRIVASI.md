@@ -16,7 +16,7 @@ Berlaku sejak 29 Desember 2026.
 
 **Kirim ke playlist.** Kalau kamu memilih fitur ini, daftar lagunya disalin dan situs TuneMyMusic dibuka. Login dilakukan di halaman layanan musikmu. Nadora tidak menerima kata sandimu.
 
-**Update.** Kalau kamu menekan Update, Nadora mengunduh versi barunya dari GitHub, mencocokkan kode SHA-256 dan kuncinya, lalu menyerahkannya ke Android untuk dipasang setelah kamu setuju. Izin memasang aplikasi tidak dipakai untuk hal lain.
+**Update.** Kalau kamu menekan Update, Nadora mengunduh versi barunya dari GitHub, mencocokkan kode SHA-256 dan kuncinya, lalu menaruhnya di folder Download untuk kamu pasang sendiri. Setelah terpasang, file itu dihapus.
 
 **Foto profil.** Foto yang kamu pilih disalin kecil ke Nadora di HP kamu dan tidak dikirim ke mana pun.
 
